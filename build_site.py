@@ -232,6 +232,7 @@ SCANNER_META: dict[str, tuple[str, str, str]] = {
     "semgrep": ("Semgrep", "rule", "rule-based"),
     "snyk": ("Snyk Code", "rule", "pattern+flow"),
     "sonarqube": ("SonarQube", "rule", "community"),
+    "lantern-dexian-v1.0.0": ("Lantern (Dexian)", "rule", "1.0.0"),
 }
 
 # Model / product page per scanner, rendered as an explicit external link on the
